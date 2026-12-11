@@ -1,0 +1,2 @@
+# Implementasi-Digital-Signal-Processing-Untuk-Analisis-dan-Identifikasi-Kondisi-Kerusakan-Bearing
+Proyek akhir mata kuliah Pengolahan Sinyal Digital (PSD) mengenai analisis karakteristik kerusakan bearing menggunakan dataset CWRU. Pengolahan meliputi analisis domain waktu, FFT, Welch PSD, frekuensi karakteristik, serta ekstraksi dan perbandingan fitur pada empat kondisi bearing. Hasilnya diimplementasikan dalam aplikasi BVA.
