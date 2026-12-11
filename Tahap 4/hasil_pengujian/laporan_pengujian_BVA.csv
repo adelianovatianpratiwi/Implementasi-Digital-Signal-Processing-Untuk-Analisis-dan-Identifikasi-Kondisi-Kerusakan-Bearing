@@ -1,0 +1,31 @@
+﻿File,Kondisi,Aspek Pengujian,Status,Keterangan
+97.mat,Normal,Pembacaan dataset,BERHASIL,File MAT berhasil dibaca
+97.mat,Normal,Ekstraksi sinyal,BERHASIL,"243,938 sampel berhasil diekstrak"
+109.mat,Inner Race Fault,Pembacaan dataset,BERHASIL,File MAT berhasil dibaca
+109.mat,Inner Race Fault,Ekstraksi sinyal,BERHASIL,"243,938 sampel berhasil diekstrak"
+122.mat,Ball Fault,Pembacaan dataset,BERHASIL,File MAT berhasil dibaca
+122.mat,Ball Fault,Ekstraksi sinyal,BERHASIL,"244,739 sampel berhasil diekstrak"
+135.mat,Outer Race Fault,Pembacaan dataset,BERHASIL,File MAT berhasil dibaca
+135.mat,Outer Race Fault,Ekstraksi sinyal,BERHASIL,"243,538 sampel berhasil diekstrak"
+97.mat,Normal,Statistik domain waktu,BERHASIL,Delapan fitur berhasil dihitung
+109.mat,Inner Race Fault,Statistik domain waktu,BERHASIL,Delapan fitur berhasil dihitung
+122.mat,Ball Fault,Statistik domain waktu,BERHASIL,Delapan fitur berhasil dihitung
+135.mat,Outer Race Fault,Statistik domain waktu,BERHASIL,Delapan fitur berhasil dihitung
+97.mat,Normal,FFT,BERHASIL,Spektrum frekuensi berhasil dihitung
+109.mat,Inner Race Fault,FFT,BERHASIL,Spektrum frekuensi berhasil dihitung
+122.mat,Ball Fault,FFT,BERHASIL,Spektrum frekuensi berhasil dihitung
+135.mat,Outer Race Fault,FFT,BERHASIL,Spektrum frekuensi berhasil dihitung
+97.mat,Normal,Welch PSD,BERHASIL,PSD berhasil dihitung
+109.mat,Inner Race Fault,Welch PSD,BERHASIL,PSD berhasil dihitung
+122.mat,Ball Fault,Welch PSD,BERHASIL,PSD berhasil dihitung
+135.mat,Outer Race Fault,Welch PSD,BERHASIL,PSD berhasil dihitung
+97.mat,Normal,Frekuensi karakteristik,BERHASIL,Lima frekuensi karakteristik berhasil dihitung
+109.mat,Inner Race Fault,Frekuensi karakteristik,BERHASIL,Lima frekuensi karakteristik berhasil dihitung
+122.mat,Ball Fault,Frekuensi karakteristik,BERHASIL,Lima frekuensi karakteristik berhasil dihitung
+135.mat,Outer Race Fault,Frekuensi karakteristik,BERHASIL,Lima frekuensi karakteristik berhasil dihitung
+SEMUA DATASET,Empat kondisi,Perbandingan,BERHASIL,Empat dataset berhasil dibandingkan
+SEMUA DATASET,Empat kondisi,Visualisasi waveform,BERHASIL,Grafik waveform berhasil dibuat dan disimpan
+SEMUA DATASET,Empat kondisi,Visualisasi FFT,BERHASIL,Grafik FFT berhasil dibuat dan disimpan
+SEMUA DATASET,Empat kondisi,Visualisasi Welch PSD,BERHASIL,Grafik Welch PSD berhasil dibuat dan disimpan
+SEMUA DATASET,Empat kondisi,Visualisasi perbandingan fitur,BERHASIL,Grafik perbandingan fitur berhasil dibuat
+SEMUA DATASET,Empat kondisi,Ekspor hasil,BERHASIL,File CSV berhasil disimpan

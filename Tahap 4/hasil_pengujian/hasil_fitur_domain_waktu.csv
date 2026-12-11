@@ -1,0 +1,33 @@
+﻿File,Condition,Parameter,Value
+97.mat,Normal,Mean,0.01255821119994551
+97.mat,Normal,Standard Deviation,0.0726870986839877
+97.mat,Normal,RMS,0.07376396805784112
+97.mat,Normal,Maximum,0.31125415384615385
+97.mat,Normal,Minimum,-0.28663753846153844
+97.mat,Normal,Peak-to-Peak,0.5978916923076922
+97.mat,Normal,Kurtosis,-0.23573744513289796
+97.mat,Normal,Crest Factor,4.219596125876629
+109.mat,Inner Race Fault,Mean,0.07669532050493705
+109.mat,Inner Race Fault,Standard Deviation,0.5829764394698096
+109.mat,Inner Race Fault,RMS,0.5879997458879141
+109.mat,Inner Race Fault,Maximum,3.569452
+109.mat,Inner Race Fault,Minimum,-2.8483
+109.mat,Inner Race Fault,Peak-to-Peak,6.417752
+109.mat,Inner Race Fault,Kurtosis,3.027312019659872
+109.mat,Inner Race Fault,Crest Factor,6.070499222087108
+122.mat,Ball Fault,Mean,0.032418880549357605
+122.mat,Ball Fault,Standard Deviation,0.14587973861066655
+122.mat,Ball Fault,RMS,0.14943855577858717
+122.mat,Ball Fault,Maximum,0.7364123076923076
+122.mat,Ball Fault,Minimum,-0.6245944615384615
+122.mat,Ball Fault,Peak-to-Peak,1.361006769230769
+122.mat,Ball Fault,Kurtosis,0.1490524707881664
+122.mat,Ball Fault,Crest Factor,4.927860175411485
+135.mat,Outer Race Fault,Mean,0.012750193251155877
+135.mat,Outer Race Fault,Standard Deviation,1.2579172063712805
+135.mat,Outer Race Fault,RMS,1.2579818224095562
+135.mat,Outer Race Fault,Maximum,6.541282666666666
+135.mat,Outer Race Fault,Minimum,-6.148989333333333
+135.mat,Outer Race Fault,Peak-to-Peak,12.690271999999998
+135.mat,Outer Race Fault,Kurtosis,3.741617562025006
+135.mat,Outer Race Fault,Crest Factor,5.199822883082206

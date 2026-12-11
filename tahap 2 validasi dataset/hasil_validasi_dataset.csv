@@ -1,0 +1,5 @@
+File,Kondisi,Status,RPM,Sampling Rate (Hz),Jumlah Sampel,Durasi (detik),Nilai NaN,Nilai Inf,Keterangan
+97.mat,Normal,VALID,1796.0,48000,243938,5.082,0,0,Data berhasil dibaca dan diperiksa
+109.mat,Inner Race Fault,VALID,1796.0,48000,243938,5.082,0,0,Data berhasil dibaca dan diperiksa
+122.mat,Ball Fault,VALID,1796.0,48000,244739,5.0987,0,0,Data berhasil dibaca dan diperiksa
+135.mat,Outer Race Fault,VALID,1796.0,48000,243538,5.0737,0,0,Data berhasil dibaca dan diperiksa

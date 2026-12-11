@@ -1,0 +1,9 @@
+KESIMPULAN AWAL ANALISIS BEARING
+
+Analisis membandingkan kondisi Normal, Inner Race Fault, Ball Fault, dan Outer Race Fault menggunakan fitur domain waktu, FFT, Welch PSD, serta envelope spectrum.
+
+Nilai RMS menggambarkan tingkat getaran efektif, sedangkan kurtosis dan crest factor membantu mengidentifikasi impuls atau puncak getaran yang menonjol. FFT dan PSD digunakan untuk mengamati komponen frekuensi dan distribusi daya. Envelope spectrum digunakan untuk membantu menonjolkan pola impuls berulang yang berkaitan dengan frekuensi karakteristik bearing.
+
+Pencocokan frekuensi dalam program ini merupakan pencocokan puncak terdekat terhadap fundamental dan harmonik teoritis. Kecocokan tidak dengan sendirinya membuktikan jenis kerusakan. Interpretasi harus mempertimbangkan RPM, geometri bearing, sampling rate, pita filter, resonansi, sideband, noise, dan kualitas sinyal.
+
+Sebelum kesimpulan final, verifikasi spesifikasi bearing, RPM setiap file, sampling rate, serta konfigurasi eksperimen CWRU. Jangan menyatakan diagnosis pasti hanya berdasarkan satu puncak frekuensi atau satu fitur statistik.

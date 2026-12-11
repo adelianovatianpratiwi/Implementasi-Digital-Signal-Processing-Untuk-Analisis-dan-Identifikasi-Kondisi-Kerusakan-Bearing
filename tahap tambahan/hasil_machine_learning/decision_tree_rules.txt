@@ -1,0 +1,10 @@
+|--- fft_spectral_energy <= 0.03183
+|   |--- class: 2
+|--- fft_spectral_energy >  0.03183
+|   |--- td_min <= -1.42157
+|   |   |--- fft_dominant_amp <= 0.39682
+|   |   |   |--- class: 1
+|   |   |--- fft_dominant_amp >  0.39682
+|   |   |   |--- class: 3
+|   |--- td_min >  -1.42157
+|   |   |--- class: 0

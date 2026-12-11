@@ -1,0 +1,4 @@
+Model,Accuracy,Precision_Macro,Recall_Macro,F1_Macro,F1_Weighted,Min_Class_F1
+Decision Tree,1.0,1.0,1.0,1.0,1.0,1.0
+Random Forest,1.0,1.0,1.0,1.0,1.0,1.0
+SVM (RBF),1.0,1.0,1.0,1.0,1.0,1.0

@@ -1,0 +1,4 @@
+File,Label_Asli,Hasil_Prediksi,Proporsi (%),Sesuai_Label,OOD
+106.mat,Inner Race Fault,Ball Fault,100.0,False,True
+119.mat,Ball Fault,Ball Fault,100.0,True,False
+131.mat,Outer Race Fault,Inner Race Fault,100.0,False,True
